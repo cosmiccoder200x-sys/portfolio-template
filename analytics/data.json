@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T08:48:37+00:00",
+  "updated_at": "2026-11-30T09:53:43+00:00",
   "collection_started_at": "2026-11-01T13:38:11+00:00",
   "note": "GitHub retains repository traffic data for only 14 days. This file accumulates daily snapshots from the first successful collection; the first run can recover only the currently available 14-day window.",
   "repositories": {
@@ -175,6 +175,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 3,
+          "uniques": 1
         }
       },
       "clones_daily": {
@@ -345,17 +349,27 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "last_14_days": {
-        "views": 0,
-        "unique_visitors": 0,
-        "clones": 8,
-        "unique_cloners": 7
+        "views": 3,
+        "unique_visitors": 1,
+        "clones": 6,
+        "unique_cloners": 6
       },
-      "referrers": [],
-      "referrers_captured_at": "2026-11-29T08:48:37+00:00",
-      "updated_at": "2026-11-29T08:48:37+00:00"
+      "referrers": [
+        {
+          "referrer": "github.com",
+          "count": 3,
+          "uniques": 1
+        }
+      ],
+      "referrers_captured_at": "2026-11-30T09:53:43+00:00",
+      "updated_at": "2026-11-30T09:53:43+00:00"
     },
     "cosmiccoder200x-sys/mindsprint": {
       "name": "mindsprint",
@@ -707,8 +721,8 @@
         "unique_cloners": 5
       },
       "referrers": [],
-      "referrers_captured_at": "2026-11-29T08:48:37+00:00",
-      "updated_at": "2026-11-29T08:48:37+00:00"
+      "referrers_captured_at": "2026-11-30T09:53:43+00:00",
+      "updated_at": "2026-11-30T09:53:43+00:00"
     },
     "cosmiccoder200x-sys/xboostproductivity": {
       "name": "xboostproductivity",
@@ -881,6 +895,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones_daily": {
@@ -1051,13 +1069,17 @@
         "2026-11-28": {
           "count": 2,
           "uniques": 1
+        },
+        "2026-11-29": {
+          "count": 1,
+          "uniques": 1
         }
       },
       "last_14_days": {
         "views": 1,
         "unique_visitors": 1,
-        "clones": 6,
-        "unique_cloners": 5
+        "clones": 7,
+        "unique_cloners": 6
       },
       "referrers": [
         {
@@ -1066,8 +1088,8 @@
           "uniques": 1
         }
       ],
-      "referrers_captured_at": "2026-11-29T08:48:37+00:00",
-      "updated_at": "2026-11-29T08:48:37+00:00"
+      "referrers_captured_at": "2026-11-30T09:53:43+00:00",
+      "updated_at": "2026-11-30T09:53:43+00:00"
     },
     "cosmiccoder200x-sys/FinSight": {
       "name": "FinSight",
@@ -1240,6 +1262,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones_daily": {
@@ -1410,6 +1436,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "last_14_days": {
@@ -1419,8 +1449,8 @@
         "unique_cloners": 4
       },
       "referrers": [],
-      "referrers_captured_at": "2026-11-29T08:48:37+00:00",
-      "updated_at": "2026-11-29T08:48:37+00:00"
+      "referrers_captured_at": "2026-11-30T09:53:43+00:00",
+      "updated_at": "2026-11-30T09:53:43+00:00"
     },
     "cosmiccoder200x-sys/devstarter": {
       "name": "devstarter",
@@ -1593,6 +1623,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 1,
+          "uniques": 1
         }
       },
       "clones_daily": {
@@ -1763,17 +1797,27 @@
         "2026-11-28": {
           "count": 1,
           "uniques": 1
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "last_14_days": {
-        "views": 0,
-        "unique_visitors": 0,
+        "views": 1,
+        "unique_visitors": 1,
         "clones": 2,
         "unique_cloners": 2
       },
-      "referrers": [],
-      "referrers_captured_at": "2026-11-29T08:48:37+00:00",
-      "updated_at": "2026-11-29T08:48:37+00:00"
+      "referrers": [
+        {
+          "referrer": "github.com",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "referrers_captured_at": "2026-11-30T09:53:43+00:00",
+      "updated_at": "2026-11-30T09:53:43+00:00"
     },
     "cosmiccoder200x-sys/gitfolio": {
       "name": "gitfolio",
@@ -1946,6 +1990,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones_daily": {
@@ -2116,17 +2164,21 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 1,
+          "uniques": 1
         }
       },
       "last_14_days": {
         "views": 0,
         "unique_visitors": 0,
-        "clones": 2,
-        "unique_cloners": 2
+        "clones": 3,
+        "unique_cloners": 3
       },
       "referrers": [],
-      "referrers_captured_at": "2026-11-29T08:48:37+00:00",
-      "updated_at": "2026-11-29T08:48:37+00:00"
+      "referrers_captured_at": "2026-11-30T09:53:43+00:00",
+      "updated_at": "2026-11-30T09:53:43+00:00"
     },
     "cosmiccoder200x-sys/build.portfolio": {
       "name": "build.portfolio",
@@ -2299,6 +2351,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones_daily": {
@@ -2469,6 +2525,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "last_14_days": {
@@ -2478,8 +2538,8 @@
         "unique_cloners": 2
       },
       "referrers": [],
-      "referrers_captured_at": "2026-11-29T08:48:37+00:00",
-      "updated_at": "2026-11-29T08:48:37+00:00"
+      "referrers_captured_at": "2026-11-30T09:53:43+00:00",
+      "updated_at": "2026-11-30T09:53:43+00:00"
     },
     "cosmiccoder200x-sys/campus-guardian-ai": {
       "name": "campus-guardian-ai",
@@ -2652,6 +2712,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones_daily": {
@@ -2822,6 +2886,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "last_14_days": {
@@ -2831,8 +2899,8 @@
         "unique_cloners": 5
       },
       "referrers": [],
-      "referrers_captured_at": "2026-11-29T08:48:37+00:00",
-      "updated_at": "2026-11-29T08:48:37+00:00"
+      "referrers_captured_at": "2026-11-30T09:53:43+00:00",
+      "updated_at": "2026-11-30T09:53:43+00:00"
     },
     "cosmiccoder200x-sys/local-brain-mcp": {
       "name": "local-brain-mcp",
@@ -3005,6 +3073,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones_daily": {
@@ -3175,13 +3247,17 @@
         "2026-11-28": {
           "count": 15,
           "uniques": 10
+        },
+        "2026-11-29": {
+          "count": 6,
+          "uniques": 5
         }
       },
       "last_14_days": {
         "views": 11,
         "unique_visitors": 1,
-        "clones": 78,
-        "unique_cloners": 37
+        "clones": 80,
+        "unique_cloners": 41
       },
       "referrers": [
         {
@@ -3190,8 +3266,8 @@
           "uniques": 1
         }
       ],
-      "referrers_captured_at": "2026-11-29T08:48:37+00:00",
-      "updated_at": "2026-11-29T08:48:37+00:00"
+      "referrers_captured_at": "2026-11-30T09:53:43+00:00",
+      "updated_at": "2026-11-30T09:53:43+00:00"
     },
     "cosmiccoder200x-sys/vibecoding.notes": {
       "name": "vibecoding.notes",
@@ -3364,6 +3440,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones_daily": {
@@ -3534,17 +3614,21 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 1,
+          "uniques": 1
         }
       },
       "last_14_days": {
         "views": 0,
         "unique_visitors": 0,
-        "clones": 1,
-        "unique_cloners": 1
+        "clones": 2,
+        "unique_cloners": 2
       },
       "referrers": [],
-      "referrers_captured_at": "2026-11-29T08:48:37+00:00",
-      "updated_at": "2026-11-29T08:48:37+00:00"
+      "referrers_captured_at": "2026-11-30T09:53:43+00:00",
+      "updated_at": "2026-11-30T09:53:43+00:00"
     },
     "cosmiccoder200x-sys/wallpaperX": {
       "name": "wallpaperX",
@@ -3717,6 +3801,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 1,
+          "uniques": 1
         }
       },
       "clones_daily": {
@@ -3887,17 +3975,27 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "last_14_days": {
-        "views": 0,
-        "unique_visitors": 0,
+        "views": 1,
+        "unique_visitors": 1,
         "clones": 6,
         "unique_cloners": 4
       },
-      "referrers": [],
-      "referrers_captured_at": "2026-11-29T08:48:37+00:00",
-      "updated_at": "2026-11-29T08:48:37+00:00"
+      "referrers": [
+        {
+          "referrer": "github.com",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "referrers_captured_at": "2026-11-30T09:53:43+00:00",
+      "updated_at": "2026-11-30T09:53:43+00:00"
     },
     "cosmiccoder200x-sys/Algoverse": {
       "name": "Algoverse",
@@ -4070,6 +4168,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones_daily": {
@@ -4240,6 +4342,10 @@
         "2026-11-28": {
           "count": 2,
           "uniques": 1
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "last_14_days": {
@@ -4249,8 +4355,8 @@
         "unique_cloners": 5
       },
       "referrers": [],
-      "referrers_captured_at": "2026-11-29T08:48:37+00:00",
-      "updated_at": "2026-11-29T08:48:37+00:00"
+      "referrers_captured_at": "2026-11-30T09:53:43+00:00",
+      "updated_at": "2026-11-30T09:53:43+00:00"
     },
     "cosmiccoder200x-sys/Focusflow": {
       "name": "Focusflow",
@@ -4423,6 +4529,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 2,
+          "uniques": 2
         }
       },
       "clones_daily": {
@@ -4593,23 +4703,32 @@
         "2026-11-28": {
           "count": 3,
           "uniques": 2
+        },
+        "2026-11-29": {
+          "count": 5,
+          "uniques": 3
         }
       },
       "last_14_days": {
-        "views": 46,
-        "unique_visitors": 1,
-        "clones": 446,
-        "unique_cloners": 171
+        "views": 48,
+        "unique_visitors": 2,
+        "clones": 451,
+        "unique_cloners": 174
       },
       "referrers": [
         {
           "referrer": "github.com",
+          "count": 2,
+          "uniques": 1
+        },
+        {
+          "referrer": "deepwiki.com",
           "count": 1,
           "uniques": 1
         }
       ],
-      "referrers_captured_at": "2026-11-29T08:48:37+00:00",
-      "updated_at": "2026-11-29T08:48:37+00:00"
+      "referrers_captured_at": "2026-11-30T09:53:43+00:00",
+      "updated_at": "2026-11-30T09:53:43+00:00"
     },
     "cosmiccoder200x-sys/portfolio": {
       "name": "portfolio",
@@ -4782,6 +4901,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones_daily": {
@@ -4952,17 +5075,21 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 1,
+          "uniques": 1
         }
       },
       "last_14_days": {
         "views": 3,
         "unique_visitors": 1,
-        "clones": 7,
-        "unique_cloners": 7
+        "clones": 8,
+        "unique_cloners": 8
       },
       "referrers": [],
-      "referrers_captured_at": "2026-11-29T08:48:37+00:00",
-      "updated_at": "2026-11-29T08:48:37+00:00"
+      "referrers_captured_at": "2026-11-30T09:53:43+00:00",
+      "updated_at": "2026-11-30T09:53:43+00:00"
     },
     "cosmiccoder200x-sys/habit-os": {
       "name": "habit-os",
@@ -5135,6 +5262,10 @@
         "2026-11-28": {
           "count": 2,
           "uniques": 1
+        },
+        "2026-11-29": {
+          "count": 1,
+          "uniques": 1
         }
       },
       "clones_daily": {
@@ -5305,17 +5436,27 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 1,
+          "uniques": 1
         }
       },
       "last_14_days": {
-        "views": 2,
+        "views": 3,
         "unique_visitors": 1,
-        "clones": 3,
-        "unique_cloners": 3
+        "clones": 2,
+        "unique_cloners": 2
       },
-      "referrers": [],
-      "referrers_captured_at": "2026-11-29T08:48:37+00:00",
-      "updated_at": "2026-11-29T08:48:37+00:00"
+      "referrers": [
+        {
+          "referrer": "github.com",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "referrers_captured_at": "2026-11-30T09:53:43+00:00",
+      "updated_at": "2026-11-30T09:53:43+00:00"
     },
     "cosmiccoder200x-sys/studyos": {
       "name": "studyos",
@@ -5488,6 +5629,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 1,
+          "uniques": 1
         }
       },
       "clones_daily": {
@@ -5658,17 +5803,27 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "last_14_days": {
-        "views": 0,
-        "unique_visitors": 0,
+        "views": 1,
+        "unique_visitors": 1,
         "clones": 2,
         "unique_cloners": 2
       },
-      "referrers": [],
-      "referrers_captured_at": "2026-11-29T08:48:37+00:00",
-      "updated_at": "2026-11-29T08:48:37+00:00"
+      "referrers": [
+        {
+          "referrer": "github.com",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "referrers_captured_at": "2026-11-30T09:53:43+00:00",
+      "updated_at": "2026-11-30T09:53:43+00:00"
     },
     "cosmiccoder200x-sys/Gullylabs": {
       "name": "Gullylabs",
@@ -5841,6 +5996,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 1,
+          "uniques": 1
         }
       },
       "clones_daily": {
@@ -6011,17 +6170,27 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "last_14_days": {
-        "views": 0,
-        "unique_visitors": 0,
+        "views": 1,
+        "unique_visitors": 1,
         "clones": 4,
         "unique_cloners": 3
       },
-      "referrers": [],
-      "referrers_captured_at": "2026-11-29T08:48:37+00:00",
-      "updated_at": "2026-11-29T08:48:37+00:00"
+      "referrers": [
+        {
+          "referrer": "github.com",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "referrers_captured_at": "2026-11-30T09:53:43+00:00",
+      "updated_at": "2026-11-30T09:53:43+00:00"
     },
     "cosmiccoder200x-sys/Trekking-Management": {
       "name": "Trekking-Management",
@@ -6194,6 +6363,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 1,
+          "uniques": 1
         }
       },
       "clones_daily": {
@@ -6364,17 +6537,27 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 1,
+          "uniques": 1
         }
       },
       "last_14_days": {
-        "views": 0,
-        "unique_visitors": 0,
-        "clones": 1,
-        "unique_cloners": 1
+        "views": 1,
+        "unique_visitors": 1,
+        "clones": 2,
+        "unique_cloners": 2
       },
-      "referrers": [],
-      "referrers_captured_at": "2026-11-29T08:48:37+00:00",
-      "updated_at": "2026-11-29T08:48:37+00:00"
+      "referrers": [
+        {
+          "referrer": "github.com",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "referrers_captured_at": "2026-11-30T09:53:43+00:00",
+      "updated_at": "2026-11-30T09:53:43+00:00"
     },
     "cosmiccoder200x-sys/portfolio-template": {
       "name": "portfolio-template",
@@ -6547,6 +6730,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones_daily": {
@@ -6717,13 +6904,17 @@
         "2026-11-28": {
           "count": 10,
           "uniques": 7
+        },
+        "2026-11-29": {
+          "count": 17,
+          "uniques": 10
         }
       },
       "last_14_days": {
         "views": 30,
         "unique_visitors": 1,
-        "clones": 1206,
-        "unique_cloners": 500
+        "clones": 1216,
+        "unique_cloners": 502
       },
       "referrers": [
         {
@@ -6732,8 +6923,8 @@
           "uniques": 1
         }
       ],
-      "referrers_captured_at": "2026-11-29T08:48:37+00:00",
-      "updated_at": "2026-11-29T08:48:37+00:00"
+      "referrers_captured_at": "2026-11-30T09:53:43+00:00",
+      "updated_at": "2026-11-30T09:53:43+00:00"
     },
     "cosmiccoder200x-sys/Modulr": {
       "name": "Modulr",
@@ -6906,6 +7097,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones_daily": {
@@ -7076,17 +7271,21 @@
         "2026-11-28": {
           "count": 4,
           "uniques": 3
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "last_14_days": {
         "views": 0,
         "unique_visitors": 0,
-        "clones": 13,
-        "unique_cloners": 12
+        "clones": 12,
+        "unique_cloners": 11
       },
       "referrers": [],
-      "referrers_captured_at": "2026-11-29T08:48:37+00:00",
-      "updated_at": "2026-11-29T08:48:37+00:00"
+      "referrers_captured_at": "2026-11-30T09:53:43+00:00",
+      "updated_at": "2026-11-30T09:53:43+00:00"
     },
     "cosmiccoder200x-sys/E--learning": {
       "name": "E--learning",
@@ -7259,6 +7458,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 1,
+          "uniques": 1
         }
       },
       "clones_daily": {
@@ -7429,23 +7632,27 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "last_14_days": {
-        "views": 16,
+        "views": 2,
         "unique_visitors": 1,
-        "clones": 40,
-        "unique_cloners": 22
+        "clones": 7,
+        "unique_cloners": 7
       },
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 3,
+          "count": 2,
           "uniques": 1
         }
       ],
-      "referrers_captured_at": "2026-11-29T08:48:37+00:00",
-      "updated_at": "2026-11-29T08:48:37+00:00"
+      "referrers_captured_at": "2026-11-30T09:53:43+00:00",
+      "updated_at": "2026-11-30T09:53:43+00:00"
     },
     "cosmiccoder200x-sys/AirTouchAI": {
       "name": "AirTouchAI",
@@ -7618,6 +7825,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones_daily": {
@@ -7788,6 +7999,10 @@
         "2026-11-28": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-11-29": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "last_14_days": {
@@ -7797,8 +8012,8 @@
         "unique_cloners": 2
       },
       "referrers": [],
-      "referrers_captured_at": "2026-11-29T08:48:37+00:00",
-      "updated_at": "2026-11-29T08:48:37+00:00"
+      "referrers_captured_at": "2026-11-30T09:53:43+00:00",
+      "updated_at": "2026-11-30T09:53:43+00:00"
     }
   }
 }
