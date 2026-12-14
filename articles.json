@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "id": "d245444403054ca090b3dbb09fc761e4",
+    "slug": "i-can-build-with-ai-but-can-i-explain-what-i-built",
+    "title": "I Can Build With AI, but Can I Explain What I Built?",
+    "url": "https://www.linkedin.com/pulse/i-can-build-ai-explain-what-built-sreerang-p-hxm9c/",
+    "description": "A reflection from HackerRank Orchestrate on understanding the architecture and engineering decisions behind an AI-built project.",
+    "published": "2026-12-13",
+    "platform": "LinkedIn",
+    "thumbnail": "https://media.licdn.com/dms/image/v2/D5612AQGuoupkkY_Iig/article-cover_image-shrink_720_1280/B56aJwilPWG4AQ-/0/1797184448729?e=2147483647&v=beta&t=y24B5cHQLduueb6GH1dS8BtBjuxDme9NFmS_QGwmTNw",
+    "tags": [
+      "AI",
+      "System Design",
+      "Software Engineering"
+    ],
+    "featured": true,
+    "category": "Engineering"
+  }
+]
