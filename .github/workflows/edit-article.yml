@@ -1,0 +1,73 @@
+name: Edit Article
+
+on:
+  workflow_dispatch:
+    inputs:
+      identifier:
+        description: Article ID or slug from articles.json
+        required: true
+        type: string
+      title:
+        description: 'Article title (blank keeps current value)'
+        required: false
+        type: string
+      url:
+        description: 'Original article URL (blank keeps current value)'
+        required: false
+        type: string
+      description:
+        description: 'Short description (blank keeps current value)'
+        required: false
+        type: string
+      published:
+        description: 'Publication date (YYYY-MM-DD) (blank keeps current value)'
+        required: false
+        type: string
+      platform:
+        description: 'Publishing platform (blank keeps current value)'
+        required: false
+        type: string
+      thumbnail:
+        description: 'Thumbnail URL (blank keeps current value, !clear removes it)'
+        required: false
+        type: string
+      tags:
+        description: 'Comma-separated tags (blank keeps current value, !clear removes it)'
+        required: false
+        type: string
+      category:
+        description: 'Category (blank keeps current value, !clear removes it)'
+        required: false
+        type: string
+      featured:
+        description: 'Show on the portfolio homepage (blank keeps current value)'
+        required: false
+        type: choice
+        default: keep
+        options: [keep, 'true', 'false']
+      dry_run:
+        description: Validate and test without publishing
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+jobs:
+  manage:
+    uses: ./.github/workflows/article-management.yml
+    with:
+      operation: edit
+      dry_run: ${{ inputs.dry_run }}
+      identifier: ${{ inputs.identifier }}
+      title: ${{ inputs.title }}
+      url: ${{ inputs.url }}
+      description: ${{ inputs.description }}
+      published: ${{ inputs.published }}
+      platform: ${{ inputs.platform }}
+      thumbnail: ${{ inputs.thumbnail }}
+      tags: ${{ inputs.tags }}
+      category: ${{ inputs.category }}
+      featured: ${{ inputs.featured != 'keep' && inputs.featured || '' }}

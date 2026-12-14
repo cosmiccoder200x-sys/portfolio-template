@@ -1,0 +1,26 @@
+name: Delete Article
+
+on:
+  workflow_dispatch:
+    inputs:
+      identifier:
+        description: Article ID or slug from articles.json
+        required: true
+        type: string
+      dry_run:
+        description: Validate and test without publishing
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+jobs:
+  manage:
+    uses: ./.github/workflows/article-management.yml
+    with:
+      operation: delete
+      dry_run: ${{ inputs.dry_run }}
+      identifier: ${{ inputs.identifier }}

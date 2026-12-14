@@ -1,0 +1,68 @@
+name: Publish Article
+
+on:
+  workflow_dispatch:
+    inputs:
+      title:
+        description: 'Article title'
+        required: true
+        type: string
+      url:
+        description: 'Original article URL'
+        required: true
+        type: string
+      description:
+        description: 'Short description'
+        required: true
+        type: string
+      published:
+        description: 'Publication date (YYYY-MM-DD)'
+        required: true
+        type: string
+      platform:
+        description: 'Publishing platform'
+        required: true
+        type: choice
+        options: [LinkedIn, Medium, Hashnode, DEV, Other]
+      thumbnail:
+        description: 'Thumbnail URL'
+        required: false
+        type: string
+      tags:
+        description: 'Comma-separated tags'
+        required: false
+        type: string
+      category:
+        description: 'Category'
+        required: false
+        type: string
+      featured:
+        description: 'Show on the portfolio homepage'
+        required: false
+        type: boolean
+        default: false
+      dry_run:
+        description: Validate and test without publishing
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+jobs:
+  manage:
+    uses: ./.github/workflows/article-management.yml
+    with:
+      operation: publish
+      dry_run: ${{ inputs.dry_run }}
+      title: ${{ inputs.title }}
+      url: ${{ inputs.url }}
+      description: ${{ inputs.description }}
+      published: ${{ inputs.published }}
+      platform: ${{ inputs.platform }}
+      thumbnail: ${{ inputs.thumbnail }}
+      tags: ${{ inputs.tags }}
+      category: ${{ inputs.category }}
+      featured: ${{ toJSON(inputs.featured) }}

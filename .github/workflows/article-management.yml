@@ -1,0 +1,116 @@
+name: Article management
+
+on:
+  workflow_call:
+    inputs:
+      operation:
+        required: true
+        type: string
+      dry_run:
+        type: boolean
+        default: false
+      identifier:
+        type: string
+      title:
+        type: string
+      url:
+        type: string
+      description:
+        type: string
+      published:
+        type: string
+      platform:
+        type: string
+      thumbnail:
+        type: string
+      tags:
+        type: string
+      category:
+        type: string
+      featured:
+        type: string
+
+concurrency:
+  group: portfolio-article-catalog
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    env:
+      TARGET_BRANCH: ${{ vars.ARTICLE_TARGET_BRANCH || 'feature/immersive-3d-portfolio' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.dry_run && github.ref_name || vars.ARTICLE_TARGET_BRANCH || 'feature/immersive-3d-portfolio' }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Validate article change
+        env:
+          ARTICLE_OPERATION: ${{ inputs.operation }}
+          ARTICLE_IDENTIFIER: ${{ inputs.identifier }}
+          ARTICLE_TITLE: ${{ inputs.title }}
+          ARTICLE_URL: ${{ inputs.url }}
+          ARTICLE_DESCRIPTION: ${{ inputs.description }}
+          ARTICLE_PUBLISHED: ${{ inputs.published }}
+          ARTICLE_PLATFORM: ${{ inputs.platform }}
+          ARTICLE_THUMBNAIL: ${{ inputs.thumbnail }}
+          ARTICLE_TAGS: ${{ inputs.tags }}
+          ARTICLE_CATEGORY: ${{ inputs.category }}
+          ARTICLE_FEATURED: ${{ inputs.featured }}
+        run: python scripts/manage_articles.py "$ARTICLE_OPERATION"
+      - name: Test catalog and portfolio
+        run: |
+          python -m unittest discover -s scripts -p test_manage_articles.py -v
+          python scripts/manage_articles.py check
+          node scripts/portfolio_qa.mjs
+      - name: Commit article change
+        id: commit
+        if: ${{ !inputs.dry_run }}
+        env:
+          ARTICLE_OPERATION: ${{ inputs.operation }}
+        run: |
+          if git diff --quiet -- articles.json; then
+            echo "Catalog is unchanged."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- articles.json
+          git commit -m "content(articles): ${ARTICLE_OPERATION} article"
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+      - name: Push catalog or open a pull request
+        id: push
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FORCE_PR: ${{ vars.ARTICLE_REQUIRE_PR }}
+        run: |
+          if [[ "$FORCE_PR" != true ]]; then
+            if git push origin "HEAD:refs/heads/$TARGET_BRANCH"; then
+              echo 'direct=true' >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            git fetch origin "$TARGET_BRANCH"
+            if [[ "$(git rev-parse FETCH_HEAD)" != "$(git rev-parse HEAD^)" ]]; then
+              echo 'The target branch changed. Re-run this operation against the updated catalog.'
+              exit 1
+            fi
+          fi
+          branch="article-update/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          git push origin "HEAD:refs/heads/$branch"
+          gh pr create --base "$TARGET_BRANCH" --head "$branch" \
+            --title "$(git log -1 --format=%s)" --body 'Validated article catalog update from GitHub Actions. Merge to publish.'
+      - name: Dispatch the existing GitHub Pages deployment
+        if: steps.push.outputs.direct == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy-github-pages.yml --ref "$TARGET_BRANCH"

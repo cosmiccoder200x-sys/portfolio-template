@@ -24,6 +24,8 @@ jobs:
           node-version: 20
       - name: Run dependency-free QA checks
         run: |
+          python3 scripts/manage_articles.py check
+          python3 -m unittest discover -s scripts -p test_manage_articles.py -v
           node scripts/portfolio_qa.mjs
           node --test scripts/monetization.test.mjs
           node --test scripts/assistant.test.mjs

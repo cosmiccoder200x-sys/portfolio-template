@@ -40,6 +40,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="articles.css">
+  <script src="articles.js" defer></script>
   <link rel="stylesheet" href="immersive.css">
   <link rel="stylesheet" href="mobile.css">
   <script>
@@ -78,7 +80,7 @@
   <header class="site-header">
     <a class="brand" href="#home" aria-label="Sreerang P home">S.P.</a>
     <nav class="main-nav" id="main-nav" aria-label="Main navigation">
-      <a href="#projects">Work</a><a href="templates/">Templates</a><a href="#about">About</a><a href="#contact">Contact</a><a href="analytics/">Analytics</a>
+      <a href="#projects">Work</a><a href="templates/">Templates</a><a href="articles/">Articles</a><a href="#about">About</a><a href="#contact">Contact</a><a href="analytics/">Analytics</a>
     </nav>
     <a class="header-contact" href="hire/" data-track="hire_cta">HIRE ME <span aria-hidden="true">↗</span></a>
     <button class="read-mode-toggle" id="read-mode-toggle" type="button" aria-pressed="false" aria-label="Enable read mode" title="Enable read mode">
@@ -243,6 +245,16 @@
         <p id="journey-detail-copy">Select “View milestone” to reveal a little more context.</p>
       </div>
     </section>
+
+    <div class="section-pad article-section" id="featured-articles" role="region" aria-labelledby="featured-articles-title" data-articles="featured" data-source="articles.json">
+      <div class="article-section-heading">
+        <h2 id="featured-articles-title">Featured articles</h2>
+        <a href="articles/">Browse all articles <span aria-hidden="true">↗</span></a>
+      </div>
+      <p data-article-status role="status">Loading articles…</p>
+      <div class="article-grid" data-article-grid></div>
+      <noscript>Enable JavaScript to see the current article catalog.</noscript>
+    </div>
 
     <section class="contact-section section-pad" id="contact">
       <div class="section-kicker mono reveal"><span>06</span> / THE NEXT STEP</div>
