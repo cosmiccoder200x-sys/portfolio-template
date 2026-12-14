@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "id": "workflow-smoke-fixture",
+    "slug": "workflow-smoke-fixture",
+    "title": "Workflow smoke fixture",
+    "url": "https://example.com/workflow-smoke-fixture",
+    "description": "Temporary fixture for dry-run verification.",
+    "published": "2026-12-14",
+    "platform": "Other",
+    "thumbnail": "",
+    "tags": [
+      "Testing"
+    ],
+    "category": "Verification",
+    "featured": false
+  }
+]
