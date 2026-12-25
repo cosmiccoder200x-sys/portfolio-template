@@ -1,0 +1,38 @@
+name: Refresh verified public developer activity
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 3 * * *'
+  push:
+    branches: [feature/immersive-3d-portfolio]
+    paths:
+      - scripts/collect_activity.py
+      - .github/workflows/collect-activity.yml
+permissions:
+  contents: write
+concurrency:
+  group: public-developer-activity
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/immersive-3d-portfolio
+      - name: Validate collector
+        run: python -m unittest discover -s scripts -p test_collect_activity.py
+      - name: Fetch public GitHub datasets
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/collect_activity.py
+      - name: Commit refreshed snapshot
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add activity/data.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "chore: refresh verified public activity"
+          git pull --rebase origin feature/immersive-3d-portfolio
+          git push origin HEAD:feature/immersive-3d-portfolio
