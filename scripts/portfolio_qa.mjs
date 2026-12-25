@@ -171,5 +171,6 @@ const days = activity.calendar.days;
 check("Calendar has nonnegative integer counts and unique dates", days.length>=350 && days.length<=380 && new Set(days.map(x=>x.date)).size===days.length && days.every(x=>Number.isInteger(x.count)&&x.count>=0));
 check("Activity datasets are source-linked", ["commits","pulls","releases"].every(k=>activity[k].items.every(x=>x.url.startsWith("https://github.com/"))));
 
+check("Activity displays only the contribution calendar", html.includes('id="activity-calendar"') && !/id="activity-(?:commits|prs|languages|releases)"/.test(html) && !/Recent repository commits|Merged open-source PRs|Repository languages|Latest published releases/.test(read("v3.js")));
 console.log("\n" + passed + " checks passed; " + failures.length + " failed.");
 if (failures.length) process.exitCode = 1;
