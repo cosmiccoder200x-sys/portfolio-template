@@ -646,3 +646,38 @@
 
 
 })();
+
+
+/* Quick navigation runs only on phone layouts; desktop scroll logic stays unchanged. */
+(() => {
+  const phone = matchMedia("(max-width: 620px) and (pointer: coarse), (max-width: 950px) and (max-height: 500px) and (orientation: landscape) and (pointer: coarse)");
+  const links = [...document.querySelectorAll(".phone-dock a")];
+  const sections = [...document.querySelectorAll("main > section[id], #featured-articles")];
+  if (!links.length || !sections.length) return;
+  let frame = 0;
+  const update = () => {
+    frame = 0;
+    if (!phone.matches) return;
+    const line = Math.min(innerHeight * .32, 220);
+    const current = sections.reduce((active, section) => section.getBoundingClientRect().top <= line ? section.id : active, "home");
+    const group = ["home", "projects", "contact"].includes(current) ? current : "about";
+    links.forEach(link => {
+      if (link.dataset.phoneSection === group) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
+    });
+  };
+  const schedule = () => { if (phone.matches && !frame) frame = requestAnimationFrame(update); };
+  const sync = () => {
+    window.removeEventListener("scroll", schedule);
+    window.removeEventListener("resize", schedule);
+    if (frame) cancelAnimationFrame(frame);
+    frame = 0;
+    if (phone.matches) {
+      window.addEventListener("scroll", schedule, { passive: true });
+      window.addEventListener("resize", schedule, { passive: true });
+      schedule();
+    }
+  };
+  phone.addEventListener("change", sync);
+  sync();
+})();
