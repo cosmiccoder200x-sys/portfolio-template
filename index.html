@@ -44,6 +44,8 @@
   <script src="articles.js" defer></script>
   <link rel="stylesheet" href="immersive.css">
   <link rel="stylesheet" href="mobile.css">
+  <link rel="stylesheet" href="v3.css">
+  <script src="v3.js" defer></script>
   <script>
     if (matchMedia("(min-width: 761px) and (pointer: fine) and (prefers-reduced-motion: no-preference)").matches) {
       const runtime = document.createElement("script");
@@ -160,51 +162,82 @@
     <section class="projects-section section-pad" id="projects">
       <div class="section-kicker mono reveal"><span>05</span> / SELECTED WORK</div>
       <div class="projects-heading-row"><h2 class="section-heading reveal">Made with intent<span>.</span></h2><p class="section-note reveal">A selection of projects and experiments.</p></div>
+      <div class="v3-controls v3-home-controls"><label for="work-filter">Technology</label><select id="work-filter" data-filter="work"><option value="all">All technologies</option><option value="TypeScript">TypeScript</option><option value="JavaScript">JavaScript</option><option value="Next.js">Next.js</option><option value="SQLite">SQLite</option><option value="Flask">Flask</option><option value="Chrome APIs">Chrome APIs</option></select><span data-filter-count="work" role="status">4 projects</span><a href="lab/" class="v3-link">Engineering Lab ↗</a><button data-command-open type="button" class="v3-command-button">Quick navigation <kbd>Ctrl K</kbd></button></div>
       <div class="project-gallery-status mono" aria-live="polite">
         <span class="project-gallery-instruction">SCROLL THROUGH THE COLLECTION</span>
         <span class="project-gallery-track" aria-hidden="true"><span id="project-gallery-progress"></span></span>
-        <span class="project-gallery-count" id="project-gallery-count">01 / 03</span>
+        <span class="project-gallery-count" id="project-gallery-count">01 / 04</span>
       </div>
-      <div class="projects-grid" id="projects-grid">
-        <article class="project-card reveal">
-          <a class="project-preview-frame real-project-preview" href="assets/images/projects/modulr-screenshot.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size modulr screenshot (opens in new tab)">
-            <img src="assets/images/projects/modulr-screenshot.webp" alt="Modulr live study dashboard with navigation and AI study planner" width="1360" height="850" class="project-preview-img" loading="lazy" decoding="async">
+      <div class="projects-grid" id="projects-grid" data-filter-list="work">
+        <article class="project-card reveal" data-tech="Next.js|TypeScript|Tailwind CSS|Vitest">
+          <a class="project-preview-frame real-project-preview" href="projects/modulr/" aria-label="Read Modulr case study">
+            <img src="assets/images/projects/modulr-screenshot.webp" alt="Modulr actual interface" width="1360" height="850" class="project-preview-img" loading="lazy" decoding="async">
           </a>
-          <span class="project-number mono">Featured / Learning product</span>
-          <h3>Modulr</h3>
-          <p>An adaptive exam-learning platform for KTU students, connecting syllabus topics, previous-year questions, mastery, and mistakes into focused study sessions.</p>
+          <span class="project-number mono">01 / Learning product · Live</span>
+          <h3><a href="projects/modulr/">Modulr</a></h3>
+          <p>Adaptive exam preparation for KTU students, connecting syllabus topics, previous-year questions and learning evidence.</p>
           <div class="project-actions">
+            <a class="v3-case-link" href="projects/modulr/">Case study ↗</a>
             <a href="https://github.com/cosmiccoder200x-sys/Modulr" target="_blank" rel="noopener noreferrer">Code ↗</a>
             <a href="https://tkm-notes.vercel.app/" target="_blank" rel="noopener noreferrer">Demo ↗</a>
           </div>
         </article>
-
-        <article class="project-card reveal">
-          <a class="project-preview-frame real-project-preview" href="assets/images/projects/local-brain-mcp-screenshot.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size local-brain-mcp screenshot (opens in new tab)">
-            <img src="assets/images/projects/local-brain-mcp-screenshot.webp" alt="Local Brain MCP live website showing the shared-memory developer tool and installation command" width="1360" height="850" class="project-preview-img" loading="lazy" decoding="async">
+        <article class="project-card reveal" data-tech="TypeScript|Node.js|MCP|SQLite">
+          <a class="project-preview-frame real-project-preview" href="projects/local-brain-mcp/" aria-label="Read Local Brain MCP case study">
+            <img src="assets/images/projects/local-brain-mcp-screenshot.webp" alt="Local Brain MCP actual interface" width="1360" height="850" class="project-preview-img" loading="lazy" decoding="async">
           </a>
-          <span class="project-number mono">02 / AI DEVELOPER TOOLING</span>
-          <h3>Local Brain MCP</h3>
-          <p>A local-first memory layer for AI coding agents, indexing repository history and engineering context into an embedded SQLite vector store.</p>
+          <span class="project-number mono">02 / AI developer tooling · Published</span>
+          <h3><a href="projects/local-brain-mcp/">Local Brain MCP</a></h3>
+          <p>Local-first engineering memory shared by MCP-compatible AI coding agents.</p>
           <div class="project-actions">
+            <a class="v3-case-link" href="projects/local-brain-mcp/">Case study ↗</a>
             <a href="https://github.com/cosmiccoder200x-sys/local-brain-mcp" target="_blank" rel="noopener noreferrer">Code ↗</a>
-            <a href="https://local-brain-mcp.vercel.app" target="_blank" rel="noopener noreferrer">Demo ↗</a>
+            <a href="https://local-brain-mcp.vercel.app/" target="_blank" rel="noopener noreferrer">Demo ↗</a>
           </div>
         </article>
-
-        <article class="project-card reveal">
-          <a class="project-preview-frame real-project-preview" href="assets/images/projects/focusflow-screenshot.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size focusflow screenshot (opens in new tab)">
-            <img src="assets/images/projects/focusflow-screenshot.webp" alt="FocusFlow Chrome extension dashboard with Pomodoro timer and website activity controls" width="500" height="790" class="project-preview-img" loading="lazy" decoding="async">
+        <article class="project-card reveal" data-tech="JavaScript|HTML|CSS|Chrome APIs">
+          <a class="project-preview-frame real-project-preview" href="projects/focusflow/" aria-label="Read FocusFlow case study">
+            <img src="assets/images/projects/focusflow-screenshot.webp" alt="FocusFlow actual interface" width="500" height="790" class="project-preview-img" loading="lazy" decoding="async">
           </a>
-          <span class="project-number mono">03 / PRODUCTIVITY</span>
-          <h3>FocusFlow</h3>
-          <p>A Chrome productivity extension for website tracking, distraction blocking, Pomodoro sessions, tasks, notes, statistics, and reports.</p>
+          <span class="project-number mono">03 / Productivity · Available to install</span>
+          <h3><a href="projects/focusflow/">FocusFlow</a></h3>
+          <p>A Chrome productivity extension with focus sessions, website controls and local activity insights.</p>
           <div class="project-actions">
+            <a class="v3-case-link" href="projects/focusflow/">Case study ↗</a>
             <a href="https://github.com/cosmiccoder200x-sys/Focusflow" target="_blank" rel="noopener noreferrer">Code ↗</a>
+            <a href="https://github.com/cosmiccoder200x-sys/Focusflow#install-focusflow" target="_blank" rel="noopener noreferrer">Install ↗</a>
+          </div>
+        </article>
+        <article class="project-card reveal" data-tech="JavaScript|Cloudflare Workers|D1|Flask">
+          <a class="project-preview-frame real-project-preview" href="projects/itsmy-reading-room/" aria-label="Read It's My Reading Room case study">
+            <img src="assets/images/projects/itsmy-reading-room-screenshot.webp" alt="It's My Reading Room actual interface" width="1360" height="850" class="project-preview-img" loading="lazy" decoding="async">
+          </a>
+          <span class="project-number mono">04 / Reading platform · Private access</span>
+          <h3><a href="projects/itsmy-reading-room/">It's My Reading Room</a></h3>
+          <p>A personal reading companion for finding practical ideas, saving them and returning to reading progress.</p>
+          <div class="project-actions">
+            <a class="v3-case-link" href="projects/itsmy-reading-room/">Case study ↗</a>
+            <a href="https://github.com/cosmiccoder200x-sys/itsmy-reading-room" target="_blank" rel="noopener noreferrer">Code ↗</a>
+            
           </div>
         </article>
       </div>
+      <div class="v3-lab-cta"><div><h3>More experiments in the lab.</h3><p>PolishT, open-source contributions, vocabulary tools and ongoing projects.</p></div><a class="v3-link" href="lab/">Explore Engineering Lab ↗</a></div>
     </section>
+
+    <div class="section-pad v3-feature" id="developer-activity" role="region" aria-labelledby="developer-activity-title">
+      <div class="section-kicker mono">DEVELOPER ACTIVITY</div><div class="v3-heading-row"><div><h2 class="section-heading" id="developer-activity-title">Building in public<span>.</span></h2><p class="v3-muted">Public GitHub data. Repository activity is not a count of hours worked.</p></div><a class="v3-link" href="https://github.com/cosmiccoder200x-sys" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a></div>
+      <div class="v3-activity" id="activity-dashboard" data-source="activity/data.json" aria-busy="true"><p id="activity-status" role="status">Loading verified GitHub snapshot…</p><div id="activity-calendar"></div><div class="v3-activity-grid"><div class="v3-panel" id="activity-commits"></div><div class="v3-panel" id="activity-prs"></div><div class="v3-panel" id="activity-languages"></div><div class="v3-panel" id="activity-releases"></div></div><noscript><p>JavaScript is disabled. View the <a href="https://github.com/cosmiccoder200x-sys">GitHub profile</a> for activity.</p></noscript></div>
+    </div>
+    <div class="section-pad v3-feature" id="achievements" role="region" aria-labelledby="achievements-title">
+      <div class="section-kicker mono">SELECTED MILESTONES</div><h2 class="section-heading" id="achievements-title">Work with evidence<span>.</span></h2><p class="v3-muted">Technical contributions with public source links.</p>
+      <div class="v3-achievement-grid">
+       <article><span class="v3-status">Merged</span><h3>Dependency-aware planning</h3><p>Resolve: critical-path analysis and deadline feasibility.</p><a href="https://github.com/tkmfoss/Resolve/pull/28" target="_blank" rel="noopener noreferrer">PR #28 ↗</a></article>
+       <article><span class="v3-status">Merged</span><h3>Spatial hash partitioning</h3><p>Krampus: optimize collision detection using spatial indexing.</p><a href="https://github.com/tkmfoss/krampus/pull/14" target="_blank" rel="noopener noreferrer">PR #14 ↗</a></article>
+       <article><span class="v3-status">Merged</span><h3>Fault-tolerant VCD parsing</h3><p>VCD Reviewer: grammar-aware validation and structured error recovery.</p><a href="https://github.com/tkmfoss/vcd-reviewer/pull/20" target="_blank" rel="noopener noreferrer">PR #20 ↗</a></article>
+       <article><span class="v3-status">Published</span><h3>Local Brain MCP on npm</h3><p>Local-first memory for AI coding agents.</p><a href="https://www.npmjs.com/package/local-brain-mcp" target="_blank" rel="noopener noreferrer">Package ↗</a></article>
+      </div>
+    </div>
 
     <section class="journey-section section-pad" id="journey">
       <div class="section-kicker mono reveal"><span>07</span> / THE JOURNEY SO FAR</div>
@@ -303,7 +336,7 @@
       </div>
     </section>
   </main>
-  <footer class="site-footer mono" aria-label="Portfolio footer"><span>© 2026 SREERANG P</span><span>BUILT WITH CURIOSITY <span class="footer-dot">●</span></span><a href="#skills">SKILLS</a><a href="#education">EDUCATION</a><a href="#certifications">CERTIFICATES</a><a href="#journey">JOURNEY</a><a href="analytics/">ANALYTICS ↗</a><a href="templates/">TEMPLATES ↗</a><a href="hire/" data-track="hire_cta">HIRE ME ↗</a><a href="articles/">Articles</a>
+  <footer class="site-footer mono" aria-label="Portfolio footer"><span>© 2026 SREERANG P</span><span>BUILT WITH CURIOSITY <span class="footer-dot">●</span></span><a href="#skills">SKILLS</a><a href="#education">EDUCATION</a><a href="#certifications">CERTIFICATES</a><a href="#journey">JOURNEY</a><a href="#developer-activity">ACTIVITY</a><a href="#achievements">MILESTONES</a><a href="lab/">LAB ↗</a><a href="analytics/">ANALYTICS ↗</a><a href="templates/">TEMPLATES ↗</a><a href="hire/" data-track="hire_cta">HIRE ME ↗</a><a href="articles/">Articles</a>
       <a href="privacy/">PRIVACY ↗</a><a href="#home">TOP ↑</a></footer>
 
   <section class="ai-assistant" id="portfolio-ai-assistant" aria-label="Ask Sreerang AI assistant">

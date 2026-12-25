@@ -23,15 +23,16 @@ import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.m
     new THREE.Vector3(10, 2, -33),   // 06 / Modulr
     new THREE.Vector3(5, 4, -38),    // 07 / Local Brain MCP
     new THREE.Vector3(-2, 2, -43),   // 08 / FocusFlow
-    new THREE.Vector3(2, -2, -58),   // 09 / Project gallery exit
+    new THREE.Vector3(-3, 0, -50),   // 09 / Reading Room
+    new THREE.Vector3(2, -2, -58),   // 10 / Project gallery exit
     new THREE.Vector3(-8, -3, -66),  // 10 / Journey
     new THREE.Vector3(-1, 1, -75)    // 11 / Contact
   ];
 
-  // The project chapter uses four camera segments so each project gets its own pass-through.
-  const routeSegments = [1, 1, 1, 1, 1, 4, 1, 1];
-  const chapterWaypointIndices = [0, 1, 2, 3, 4, 5, 9, 10, 11];
-  const projectWaypointIndices = [6, 7, 8];
+  // The project chapter uses five camera segments so each project gets its own pass-through.
+  const routeSegments = [1, 1, 1, 1, 1, 5, 1, 1];
+  const chapterWaypointIndices = [0, 1, 2, 3, 4, 5, 10, 11, 12];
+  const projectWaypointIndices = [6, 7, 8, 9];
 
   const chapterNames = [
     "01 / ORIGIN",

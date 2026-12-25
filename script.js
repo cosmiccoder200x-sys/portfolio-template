@@ -503,56 +503,29 @@
   const galleryCards = [...document.querySelectorAll("#projects-grid .project-card")];
   const galleryProgress = document.getElementById("project-gallery-progress");
   const galleryCount = document.getElementById("project-gallery-count");
-
-  if (galleryCards.length && "IntersectionObserver" in window) {
-    const galleryVisibility = new Map(galleryCards.map((card) => [card, 0]));
-
-    const galleryObserver = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        galleryVisibility.set(entry.target, entry.isIntersecting ? entry.intersectionRatio : 0);
-      });
-
-      const visibleRatio = Math.max(...galleryVisibility.values());
-      if (visibleRatio <= 0) return;
-
-      const activeCard = galleryCards.reduce((best, card) => {
-        return galleryVisibility.get(card) > galleryVisibility.get(best) ? card : best;
-      }, galleryCards[0]);
-      const activeIndex = galleryCards.indexOf(activeCard);
-
-      galleryCards.forEach((card, index) => {
-        card.classList.toggle("is-gallery-active", index === activeIndex);
-      });
-
-      if (galleryProgress) {
-        galleryProgress.style.width = `${((activeIndex + 1) / galleryCards.length) * 100}%`;
-      }
-      if (galleryCount) {
-        galleryCount.textContent = `${String(activeIndex + 1).padStart(2, "0")} / ${String(galleryCards.length).padStart(2, "0")}`;
-      }
-    }, {
-      rootMargin: "-20% 0px -20% 0px",
-      threshold: [0, .15, .35, .55, .75, .9]
+  let galleryFrame = 0;
+  const updateGallery = () => {
+    galleryFrame = 0;
+    const cards = galleryCards.filter(card => !card.hidden);
+    if (!cards.length) return;
+    const center = window.innerHeight * .5;
+    let active = cards[0], nearest = Infinity;
+    cards.forEach(card => {
+      const rect = card.getBoundingClientRect();
+      const distance = Math.abs(rect.top + rect.height / 2 - center);
+      if (distance < nearest) { nearest = distance; active = card; }
     });
-
-    galleryCards.forEach((card) => galleryObserver.observe(card));
-  } else if (galleryCards.length) {
-    const updateGalleryFallback = () => {
-      const center = window.innerHeight * .5;
-      let activeIndex = 0;
-      let nearest = Infinity;
-      galleryCards.forEach((card, index) => {
-        const rect = card.getBoundingClientRect();
-        const distance = Math.abs((rect.top + rect.height / 2) - center);
-        if (distance < nearest) { nearest = distance; activeIndex = index; }
-      });
-      galleryCards.forEach((card, index) => card.classList.toggle("is-gallery-active", index === activeIndex));
-      if (galleryProgress) galleryProgress.style.width = `${((activeIndex + 1) / galleryCards.length) * 100}%`;
-      if (galleryCount) galleryCount.textContent = `${String(activeIndex + 1).padStart(2, "0")} / ${String(galleryCards.length).padStart(2, "0")}`;
-    };
-    window.addEventListener("scroll", updateGalleryFallback, { passive: true });
-    window.addEventListener("resize", updateGalleryFallback, { passive: true });
-    updateGalleryFallback();
+    galleryCards.forEach(card => card.classList.toggle("is-gallery-active", card === active));
+    const index = cards.indexOf(active) + 1;
+    if (galleryProgress) galleryProgress.style.width = `${index / cards.length * 100}%`;
+    if (galleryCount) galleryCount.textContent = `${String(index).padStart(2,"0")} / ${String(cards.length).padStart(2,"0")}`;
+  };
+  const scheduleGallery = () => { if (!galleryFrame) galleryFrame = requestAnimationFrame(updateGallery); };
+  if (galleryCards.length) {
+    window.addEventListener("scroll", scheduleGallery, {passive:true});
+    window.addEventListener("resize", scheduleGallery, {passive:true});
+    document.addEventListener("portfolio:filterchange", scheduleGallery);
+    scheduleGallery();
   }
 
   /* ==========================================================================
@@ -652,7 +625,7 @@
 (() => {
   const phone = matchMedia("(max-width: 620px) and (pointer: coarse), (max-width: 950px) and (max-height: 500px) and (orientation: landscape) and (pointer: coarse)");
   const links = [...document.querySelectorAll(".phone-dock a")];
-  const sections = [...document.querySelectorAll("main > section[id], #featured-articles")];
+  const sections = [...document.querySelectorAll("main > section[id], #developer-activity, #achievements, #featured-articles")];
   if (!links.length || !sections.length) return;
   let frame = 0;
   const update = () => {
@@ -660,7 +633,7 @@
     if (!phone.matches) return;
     const line = Math.min(innerHeight * .32, 220);
     const current = sections.reduce((active, section) => section.getBoundingClientRect().top <= line ? section.id : active, "home");
-    const group = ["home", "projects", "contact"].includes(current) ? current : "about";
+    const group = ["developer-activity", "achievements"].includes(current) ? "projects" : ["home", "projects", "contact"].includes(current) ? current : "about";
     links.forEach(link => {
       if (link.dataset.phoneSection === group) link.setAttribute("aria-current", "location");
       else link.removeAttribute("aria-current");

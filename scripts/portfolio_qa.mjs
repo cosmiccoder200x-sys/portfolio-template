@@ -157,5 +157,19 @@ check("Mobile navigation supports outside-click and Escape dismissal", script.in
 check("Mobile stylesheet covers compact phones and touch targets", mobileCss.includes("@media (max-width: 380px)") && mobileCss.includes("min-height: 44px"));
 check("Mobile layout prevents horizontal page overflow", mobileCss.includes("overflow-x: clip") && mobileCss.includes("100dvh"));
 
+
+const v3Pages = ["lab/index.html", "projects/modulr/index.html", "projects/local-brain-mcp/index.html", "projects/focusflow/index.html", "projects/itsmy-reading-room/index.html"];
+const v3Sources = v3Pages.map(read);
+check("All four case studies and the lab are present", v3Pages.every(p=>fs.existsSync(path.join(root,p))));
+try { new vm.Script(read("v3.js")); check("V3 interaction script parses", true); } catch(e) { check("V3 interaction script parses", false,e.message); }
+const v3Broken = v3Pages.flatMap((page,i)=>[...v3Sources[i].matchAll(/(?:href|src)=["']([^"']+)["']/g)].map(m=>m[1]).filter(ref=>!localFileExists(ref,page)));
+check("Case study and lab local paths resolve", v3Broken.length===0,v3Broken.join(", "));
+check("Reading Room is featured and MathSurge stays in Lab", html.includes('projects/itsmy-reading-room/') && !html.includes('MathSurge') && v3Sources[0].includes('MathSurge') && v3Sources[0].includes('In development'));
+check("Excluded projects and resume downloads are not exposed", !/BS Predict AI|bs-predict-ai|download[- ]resume|download[- ]résumé/i.test([html,...v3Sources,read("v3.js")].join("\n")));
+const activity = JSON.parse(read("activity/data.json"));
+const days = activity.calendar.days;
+check("Calendar has nonnegative integer counts and unique dates", days.length>=350 && days.length<=380 && new Set(days.map(x=>x.date)).size===days.length && days.every(x=>Number.isInteger(x.count)&&x.count>=0));
+check("Activity datasets are source-linked", ["commits","pulls","releases"].every(k=>activity[k].items.every(x=>x.url.startsWith("https://github.com/"))));
+
 console.log("\n" + passed + " checks passed; " + failures.length + " failed.");
 if (failures.length) process.exitCode = 1;

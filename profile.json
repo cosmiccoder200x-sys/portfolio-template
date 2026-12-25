@@ -65,6 +65,13 @@
       "desc": "A Chrome productivity extension combining website usage tracking, distraction blocking, Pomodoro sessions, tasks, notes, statistics, and reports.",
       "stack": "JavaScript · HTML · CSS · Chrome Extension APIs",
       "link": "https://github.com/cosmiccoder200x-sys/Focusflow"
+    },
+    {
+      "title": "It's My Reading Room",
+      "type": "READING PLATFORM / PRIVATE ACCESS",
+      "desc": "A personal reading companion with searchable guides, saved ideas and authenticated reading progress. Hosted access is private.",
+      "stack": "JavaScript · Cloudflare Workers · D1 · Flask",
+      "link": "https://github.com/cosmiccoder200x-sys/itsmy-reading-room"
     }
   ],
   "links": {
@@ -137,6 +144,11 @@
         "name": "FocusFlow",
         "description": "A Chrome productivity extension.",
         "technologies": "JavaScript, HTML, CSS"
+      },
+      {
+        "name": "It's My Reading Room",
+        "description": "Private reading companion with searchable guides and authenticated per-account reading progress.",
+        "technologies": "JavaScript, Cloudflare Workers, D1, Flask"
       }
     ],
     "certifications": [
@@ -151,7 +163,8 @@
       "Do not invent project outcomes, user counts, revenue, awards, employment, internships, grades, or proficiency levels.",
       "Treat project names, technologies, and descriptions as supplied portfolio facts. If a visitor asks for details not provided, say they are not specified and point to the relevant GitHub repository.",
       "Do not overemphasize hardware or imply that Sreerang wants an electronics career. His stated interests focus on software, AI/ML, data science, and developer tooling.",
-      "Use concise prose by default. Use bullets only when they improve clarity or the visitor requests them."
+      "Use concise prose by default. Use bullets only when they improve clarity or the visitor requests them.",
+      "Engineering lab includes PolishT (beta), Resolve (open-source contribution), Engineering Vocabulary Desk (live), and MathSurge (unfinished). Do not claim private reading room access is public or MathSurge is released."
     ]
   }
 }
