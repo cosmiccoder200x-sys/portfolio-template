@@ -754,3 +754,10 @@ body[data-cinematic-phase="handoff"] .world-meta-caption {
     transform: none !important;
   }
 }
+
+/* Real product screenshots retain their original colors and full content. */
+#projects-grid .project-card .real-project-preview { display: block; background: #0c0c0e; }
+#projects-grid .project-card .real-project-preview .project-preview-img {
+  object-fit: contain; object-position: center; filter: none; transform: none;
+}
+#projects-grid .project-card .real-project-preview:focus-visible { outline: 2px solid var(--white); outline-offset: 3px; clip-path: none; }
