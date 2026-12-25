@@ -91,6 +91,12 @@
       "issued": "October 2026"
     },
     {
+      "name": "AI/ML for Geodata Analytics",
+      "issuer": "Indian Institute of Remote Sensing (IIRS), ISRO",
+      "issued": "August 2026",
+      "details": "10-hour course on AI and machine learning in geospatial data analytics."
+    },
+    {
       "name": "5-Day AI Agents: Intensive Vibe Coding Course",
       "issuer": "Google",
       "issued": "June 2026"
@@ -153,7 +159,8 @@
     ],
     "certifications": [
       "5-Day AI Agents: Intensive Vibe Coding Course — Google, June 2026",
-      "Gemini Certified University Student — Google for Education, April 2026; valid until April 2029"
+      "Gemini Certified University Student — Google for Education, April 2026; valid until April 2029",
+      "AI/ML for Geodata Analytics — IIRS, ISRO, August 2026; 10-hour course."
     ],
     "response_guidance": [
       "Use this context together with the main portfolio fields when answering questions about Sreerang.",
@@ -165,6 +172,17 @@
       "Do not overemphasize hardware or imply that Sreerang wants an electronics career. His stated interests focus on software, AI/ML, data science, and developer tooling.",
       "Use concise prose by default. Use bullets only when they improve clarity or the visitor requests them.",
       "Engineering lab includes PolishT (beta), Resolve (open-source contribution), Engineering Vocabulary Desk (live), and MathSurge (unfinished). Do not claim private reading room access is public or MathSurge is released."
+    ],
+    "professional_experience": [
+      "FlyRank AI is listed under Sreerang's LinkedIn experience. Do not infer his title, dates, responsibilities or employment status."
     ]
-  }
+  },
+  "experience": [
+    {
+      "organization": "FlyRank AI",
+      "type": "Professional experience",
+      "source": "https://www.linkedin.com/in/sreerang-p/",
+      "details": "Role, dates and responsibilities are not specified."
+    }
+  ]
 }
