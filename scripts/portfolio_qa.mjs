@@ -172,5 +172,6 @@ check("Calendar has nonnegative integer counts and unique dates", days.length>=3
 check("Activity datasets are source-linked", ["commits","pulls","releases"].every(k=>activity[k].items.every(x=>x.url.startsWith("https://github.com/"))));
 
 check("Activity displays only the contribution calendar", html.includes('id="activity-calendar"') && !/id="activity-(?:commits|prs|languages|releases)"/.test(html) && !/Recent repository commits|Merged open-source PRs|Repository languages|Latest published releases/.test(read("v3.js")));
+check("FlyRank AI experience and IIRS ISRO certification are visible", html.includes('id="professional-experience"') && html.includes('id="geodata-certification"') && html.includes('AI/ML for Geodata Analytics') && JSON.parse(profileText).experience.some(x => x.organization === "FlyRank AI") && JSON.parse(profileText).certifications.some(x => x.name === "AI/ML for Geodata Analytics"));
 console.log("\n" + passed + " checks passed; " + failures.length + " failed.");
 if (failures.length) process.exitCode = 1;

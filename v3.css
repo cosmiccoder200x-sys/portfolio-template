@@ -121,3 +121,9 @@ kbd { font:inherit; color:#aaa; font-size:.74em; margin-left:4px; }
 }
 @media (max-width:380px) { .v3-flow {grid-template-columns:1fr;} .v3-card-top {flex-wrap:wrap;} }
 @media (prefers-reduced-motion:reduce) { .v3-page *,.v3-feature * { animation:none!important; transition:none!important; } }
+
+/* Keep the extra credential and experience card aligned with the existing grids. */
+.certifications-grid .certification-item--wide { grid-column:1 / -1; }
+#professional-experience { margin:0 0 clamp(24px,4vw,48px); }
+#professional-experience h3 { margin:6px 0 0; }
+#professional-experience .v3-eyebrow { color:var(--v3-muted); }
