@@ -3,34 +3,6 @@
   "calendar": {
     "days": [
       {
-        "date": "2025-12-21",
-        "count": 0
-      },
-      {
-        "date": "2025-12-22",
-        "count": 0
-      },
-      {
-        "date": "2025-12-23",
-        "count": 0
-      },
-      {
-        "date": "2025-12-24",
-        "count": 0
-      },
-      {
-        "date": "2025-12-25",
-        "count": 0
-      },
-      {
-        "date": "2025-12-26",
-        "count": 0
-      },
-      {
-        "date": "2025-12-27",
-        "count": 0
-      },
-      {
         "date": "2025-12-28",
         "count": 0
       },
@@ -1484,14 +1456,32 @@
       },
       {
         "date": "2026-12-26",
-        "count": 17
+        "count": 37
+      },
+      {
+        "date": "2026-12-27",
+        "count": 1
       }
     ],
-    "updated_at": "2026-12-26T10:34:06.915297+00:00",
+    "updated_at": "2026-12-27T10:41:19.888358+00:00",
     "source": "https://github.com/users/cosmiccoder200x-sys/contributions"
   },
   "commits": {
     "items": [
+      {
+        "repo": "local-brain-mcp",
+        "title": "Improve mobile layout and touch usability",
+        "date": "2026-12-26T14:19:07Z",
+        "url": "https://github.com/cosmiccoder200x-sys/local-brain-mcp/commit/0293928ffaf08829a81dcabc5ea6b11f5e9ce996",
+        "sha": "0293928ffaf08829a81dcabc5ea6b11f5e9ce996"
+      },
+      {
+        "repo": "local-brain-mcp",
+        "title": "Redesign public site with navy and cyan graphic identity",
+        "date": "2026-12-26T14:10:08Z",
+        "url": "https://github.com/cosmiccoder200x-sys/local-brain-mcp/commit/5b3013aece921499132967dbcf35853bc228144b",
+        "sha": "5b3013aece921499132967dbcf35853bc228144b"
+      },
       {
         "repo": "Modulr",
         "title": "Merge pull request #4 from cosmiccoder200x-sys/codex/study-prompt-quality",
@@ -1533,23 +1523,9 @@
         "date": "2026-12-23T12:37:00Z",
         "url": "https://github.com/cosmiccoder200x-sys/engineering-vocabulary-desk/commit/38403c8bf1786cc2fe0cd3d40c59743eaf00a8f2",
         "sha": "38403c8bf1786cc2fe0cd3d40c59743eaf00a8f2"
-      },
-      {
-        "repo": "itsmy-reading-room",
-        "title": "Merge pull request #3 from cosmiccoder200x-sys/feat/midnight-reading-room",
-        "date": "2026-12-22T09:31:36Z",
-        "url": "https://github.com/cosmiccoder200x-sys/itsmy-reading-room/commit/8f34056b351613894cb7de9d394808489344903d",
-        "sha": "8f34056b351613894cb7de9d394808489344903d"
-      },
-      {
-        "repo": "itsmy-reading-room",
-        "title": "Apply the midnight reading room design and new logo",
-        "date": "2026-12-22T09:29:04Z",
-        "url": "https://github.com/cosmiccoder200x-sys/itsmy-reading-room/commit/1010e9e6a32a1003c0d120b223cde287ca44a5ec",
-        "sha": "1010e9e6a32a1003c0d120b223cde287ca44a5ec"
       }
     ],
-    "updated_at": "2026-12-26T10:34:14.279072+00:00",
+    "updated_at": "2026-12-27T10:41:26.365753+00:00",
     "repositories": [
       "cosmiccoder200x-sys/Modulr",
       "cosmiccoder200x-sys/local-brain-mcp",
@@ -1619,25 +1595,25 @@
         "state": "merged"
       }
     ],
-    "updated_at": "2026-12-26T10:34:08.781931+00:00"
+    "updated_at": "2026-12-27T10:41:21.468750+00:00"
   },
   "languages": {
     "items": [
       {
         "name": "TypeScript",
-        "bytes": 2466371
+        "bytes": 2543217
       },
       {
         "name": "HTML",
-        "bytes": 1703049
+        "bytes": 1677527
       },
       {
         "name": "JavaScript",
-        "bytes": 573212
+        "bytes": 603163
       },
       {
         "name": "CSS",
-        "bytes": 144138
+        "bytes": 146631
       },
       {
         "name": "Python",
@@ -1652,7 +1628,7 @@
         "bytes": 432
       }
     ],
-    "updated_at": "2026-12-26T10:34:16.091651+00:00",
+    "updated_at": "2026-12-27T10:41:28.069035+00:00",
     "repositories": [
       "cosmiccoder200x-sys/Modulr",
       "cosmiccoder200x-sys/local-brain-mcp",
@@ -1678,7 +1654,7 @@
         "url": "https://github.com/cosmiccoder200x-sys/Modulr/releases/tag/v3"
       }
     ],
-    "updated_at": "2026-12-26T10:34:17.838260+00:00",
+    "updated_at": "2026-12-27T10:41:29.585851+00:00",
     "repositories": [
       "cosmiccoder200x-sys/Modulr",
       "cosmiccoder200x-sys/local-brain-mcp",
